@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="offline_tint">#FDBA74</color>
+    <color name="offline_bg">#33C2410C</color>
+    <color name="tile_bg">#33FFFFFF</color>
+</resources>

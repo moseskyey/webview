@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- brand_primary comes from app.properties -->
+    <color name="offline_tint">#C2410C</color>
+    <color name="offline_bg">#FFF7ED</color>
+    <color name="tile_bg">#1A0F766E</color>
+    <color name="white">#FFFFFF</color>
+</resources>

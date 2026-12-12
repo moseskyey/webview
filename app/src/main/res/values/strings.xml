@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- app_name comes from app.properties -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_share">Share</string>
+    <string name="action_privacy">Privacy settings</string>
+    <string name="offline_title">You\'re offline</string>
+    <string name="offline_message">Check your mobile data or Wi-Fi. The page reloads as soon as you\'re back online.</string>
+    <string name="ssl_title">Secure connection failed</string>
+    <string name="ssl_message">The site\'s security certificate could not be verified, so the page was not opened.</string>
+    <string name="try_again">Try again</string>
+    <string name="network_settings">Open network settings</string>
+    <string name="still_offline">Still offline</string>
+    <string name="no_app_found">No app found to open this link</string>
+    <string name="choose_file">Choose file</string>
+    <string name="download_started">Downloading…</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_unsupported">This file can\'t be downloaded</string>
+    <string name="channel_general">General</string>
+    <string name="notify_title">Stay updated</string>
+    <string name="notify_message">Turn on notifications to get important updates the moment they happen.</string>
+    <string name="notify_allow">Turn on notifications</string>
+    <string name="notify_later">Not now</string>
+</resources>
