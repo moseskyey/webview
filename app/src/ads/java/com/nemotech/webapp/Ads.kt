@@ -87,7 +87,7 @@ class Ads(
         val widthDp = (metrics.widthPixels / metrics.density).toInt()
         val adView = AdView(activity).apply {
             adUnitId = bannerId
-            setAdSize(AdSize.getCurrentOrientationAnchoredAdaptiveBannerSize(activity, widthDp))
+            setAdSize(AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(activity, widthDp))
             adListener = object : AdListener() {
                 override fun onAdLoaded() {
                     bannerLoaded = true
